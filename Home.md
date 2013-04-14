@@ -8,7 +8,7 @@ Microweber is a quality OPEN SOURCE CMS software that enables the users to creat
 It all happens with simple DRAG AND DROP functionality. Users can edit their own site just by clicking with the mouse.
 
 
-![Image](_img/banner_home.png?raw=true)
+![Image](wiki/_img/banner_home.png?raw=true)
 
 
 
