@@ -13,12 +13,12 @@ It all happens with simple DRAG AND DROP functionality. Users can edit their own
 
 
 
-[Click here for FULL documentation](/wiki/)
+[Click here for FULL documentation](wiki/)
 
-For new users see the  [User guide](/wiki/01.-User-guide)
+For new users see the  [User guide](wiki/01.-User-guide)
 
 
-If you are a developer check out the   [Developers guide](/wiki/02.-Developers-guide)
+If you are a developer check out the   [Developers guide](wiki/02.-Developers-guide)
  
 
 
