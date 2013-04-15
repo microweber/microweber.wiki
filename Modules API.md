@@ -5,7 +5,7 @@
 #Content modules
 
 ##Module: pages
-![module_pages.png](_img/module_pages.png "Pages module")
+![module_pages.png](_img/module_pages.png?raw=true "Pages module")
 
 
 Allows you to show pages navigation
@@ -29,4 +29,5 @@ Parameters
 |`ul_class`  | you can set the CSS class name for the UL  | ` <module type="pages" ul_class="nav" />` |
 |`li_class`  | you can set the CSS class name for the LI  | ` <module type="pages" li_class="nav-item" />` |
 |`link`  | allows you to set custom link of each page  | ` <module type="pages" link="somewhere/{title}/{id}" />` |
+|`template`  | the name of the template to use  | ` <module type="pages" template="stacked_pills" />` |
   
