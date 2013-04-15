@@ -77,9 +77,11 @@ or it can return the filename for single module template if the second parameter
 Example to get all templates for the contact_form module
 
 ```php
+<?php 
 //returns array with all module skins
 $template_files = module_templates('contact_form');
 print_r($template_files);
+?>
 ```
 
 Example to get the filename of the "Dream" skin
