@@ -20,6 +20,7 @@ the `$params` variable may be a sting or array
 Usage of `pages_tree()`
 
 ```php
+<?php 
 //usage with $params as string
 pages_tree('maxdepth=2'); //prints ul with li
 
@@ -54,7 +55,7 @@ $pages_params['return_data'] = true;
 $pages_params['link'] = "somewhere/{id}/{title}";
 $pages_tree= pages_tree($pages_params);
 print  $pages_tree;
-
+?>
 ```
  
  
@@ -84,9 +85,11 @@ print_r($template_files);
 Example to get the filename of the "Dream" skin
 
 ```php
+<?php 
 //returns filename of the skin as string
 $skin_file = module_templates('contact_form', 'dream');
 
 //prints filename location such as C:\xampp\htdocs\Microweber\userfiles\modules\contact_form\templates\dream.php
 var_dump($skin_file);
+?>
 ```
