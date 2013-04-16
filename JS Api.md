@@ -40,17 +40,38 @@ mw.require('utils.js', true);
 </script>
 ```
 
-##Function: mw.notification
+##Class: mw.notification
 --------
 Allows you to show notifications to the user's' screen. 
 
 It comes with several methods.
 
-  
+####
  
 ```javascript
  mw.notification.success("My message.");
  mw.notification.warning("My warning");
  mw.notification.error("Some error!");
 
+```
+
+
+If you want to post something and handle the server response
+
+use the `mw.notification.msg` function with parameter = the server response
+
+```javascript
+
+//usage: mw.notification.msg(resp);
+
+var data = {}
+data.id=1
+mw.notification.success("Backup started...");
+$.post(mw.settings.api_url+'admin/backup/api/create', data ,
+     function(resp) {
+	 mw.reload_module('admin/backup/manage');
+	 mw.notification.msg(resp);
+    }
+);
+     
 ```
