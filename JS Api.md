@@ -9,7 +9,7 @@ mw.require('forms.js', true);
 </script>
 ```
  
-##Function: mw.form.post
+####Method: `mw.form.post`
 ---
 Allows you to post form fields found in some DOM element by AJAX
 
@@ -52,11 +52,10 @@ It comes with several methods.
  mw.notification.success("My message.");
  mw.notification.warning("My warning");
  mw.notification.error("Some error!");
-
 ```
 
 
-### Method:  mw.notification.msg
+#### Method:  `mw.notification.msg`
 If you want to post something and handle the server response
 
 use the `mw.notification.msg` function with parameter = the server response
@@ -99,7 +98,7 @@ mw.require('files.js', true);
 
 
 
-### Method: mw.files.uploader
+#### Method: `mw.files.uploader`
 
 How to make uploader
 `mw.files.uploader` method is used to make a file uploader from Javascript.
@@ -132,5 +131,10 @@ parameter  | description |  usage|
 |--------------|--------------|--------------|
 |`filetypes`  | type of file, you can set custom file types supported by the uploader. Some predefined filetypes are `images`, `videos`, `files`, `documents`, `archives`, `all` | `filetypes:"zip,jpg,png"` |
 |`multiple`  | if set to true will allow the user to upload multiple files| `multiple:true` |
+|`url`  | you can set custom url to send the files. default is `mw.settings.upload_url`| `url: my_url` |
+|`multiple`  | if set to true will allow the user to upload multiple files| `multiple:true` |
+|`type`  | 'explorer', or 'filedrag' | `type:'explorer'` |
+  
+        
 
  
