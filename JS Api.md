@@ -126,7 +126,7 @@ $(document).ready(function(){
 		
 ```
 
-### Parameters for `mw.files.uploader`
+##### Parameters for `mw.files.uploader`
 parameter  | description |  usage|
 |--------------|--------------|--------------|
 |`filetypes`  | type of file, you can set custom file types supported by the uploader. Some predefined filetypes are `images`, `videos`, `files`, `documents`, `archives`, `all` | `filetypes:"zip,jpg,png"` |
