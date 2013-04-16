@@ -106,16 +106,17 @@ How to make uploader
 
 ```javascript
 $(document).ready(function(){
+
+    var uploader = mw.files.uploader({
+		filetypes:"zip,jpg,png",
+		multiple:false
+	});
 		
-        var uploader = mw.files.uploader({
-			filetypes:"zip,jpg,png",
-			multiple:false
-		});
-		
-		mw.$("#mw_uploader").append(uploader);
-				$(uploader).bind("FileUploaded", function(obj, data){
-					alert(data.src);	
-			});			
+	mw.$("#mw_uploader").append(uploader);
+	$(uploader).bind("FileUploaded", function(obj, data){
+	    alert(data.src);	
+    });
+    			
 });
 		
 ```
