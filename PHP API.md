@@ -37,12 +37,13 @@ $data = get_content($params);
 ?>
 ```
 
-Parameters and DB table fields
+Parameters and some of the DB table fields
 
 |parameter  | description |  usage|
 |--------------|--------------|--------------|
 |`id`  | the id of the page or post | ` get_content('id=1');` |
-|`parent`  | the id of the parent | ` get_content('parent=0');` |
+|`parent`   | the id of the page or post | ` get_content('id=1');` |
+| `category` | id or ids of category  | ` get_content('category=10,11&content_type=post');` | 
 |`created_by`  | the id of author | ` get_content('created_by=2');` | 
 |`content_type`  | the type of the content, currently supported are `page` or `post`  | ` get_content('content_type=post');` | 
 |`title`  | the title of the content  | ` get_content('title=Home');` | 
@@ -52,7 +53,14 @@ Parameters and DB table fields
 |`is_home`  | get the home page | ` get_content('is_home=y');` | 
 |`is_deleted`  | get the deleted content | ` get_content('is_deleted=y');` | 
 |`subtype`  | get content by sub-type, `post` and `product` are available by default | ` get_content('subtype=product');` | 
-   
+|`limit`  | you can limit the number of results | ` get_content('limit=5');` | 
+|`order_by`  | set the order of the results | ` get_content('order_by=position desc&limit=5');` | 
+|`have`  | this parameter checks if the content is also in certain db tables, some values you can use are `comments`, `categories`, `custom_fields`, `media`, `cart`  and more... | ` get_content('have=comments');`  gets content with comments |
+
+
+You can mix those parameters and make complex queries. For example we can 
+
+
  
 
 ###Function: pages_tree
