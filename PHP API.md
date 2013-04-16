@@ -161,3 +161,45 @@ $skin_file = module_templates('contact_form', 'dream');
 var_dump($skin_file);
 ?>
 ```
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+#PHP Contstants
+
+#### Directory constants
+
+|constant  | description |   example value|
+|--------------|--------------|--------------|
+|`DS`  |  the directory separator | `\` - on Windows, `/` on Linux |
+|`MW_ROOTPATH`  |  the full directory path of Microweber | `/home/your_user/public_html/` |
+|`MW_APPPATH_FULL`  |  the full directory of the `application` folder | `/home/your_user/public_html/application/` |
+|`MW_USERFILES`  |  path to the `userfiles` folder | `/home/your_user/public_html/userfiles/` |
+|`MODULES_DIR`  |  path to the `userfiles/modules` folder | `/home/your_user/public_html/userfiles/modules/` |
+|`TEMPLATEFILES`  |  path to the `userfiles/templates` folder | `/home/your_user/public_html/userfiles/templates/` 
+|`CACHEDIR`  |  path to the `cache` folder | `/home/your_user/public_html/cache/` |
+
+
+#### Other constants
+|constant  | description |   example value|
+|--------------|--------------|--------------|
+|`MW_CRON_EXEC`  | it is set when the cronjob executes | not set |
+ 
