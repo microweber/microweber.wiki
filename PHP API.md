@@ -4,6 +4,57 @@
 
 ##Content
 
+---
+
+###Function: get_content
+You can use this function get pages, posts or any other content from the database
+
+
+The function works this way:
+`get_content($params)`
+
+The `$params` variable may be a string or array
+
+
+Usage of `get_content()`
+
+```php
+<?php 
+//usage with $params as string
+$data =  get_content('id=1'); //gets the content with id 1 as array
+$data =  get_content('keyword=PHP&author=2'); //search for content with keyword PHP and author with id 2
+
+
+//usage with params as array()
+$params = array();
+$params['is_active'] = 'y'; //get only active content
+$params['parent'] = 2; //get by parent id
+$params['created_by'] = 1; //get by author id
+$params['content_type'] = 'post'; //get by content type
+$params['subtype'] = 'product'; //get by subtype
+$params['title'] = 'my title'; //get by title
+$data = get_content($params);
+?>
+```
+
+Parameters and DB table fields
+
+|parameter  | description |  usage|
+|--------------|--------------|--------------|
+|`id`  | the id of the page or post | ` get_content('id=1');` |
+|`parent`  | the id of the parent | ` get_content('parent=0');` |
+|`created_by`  | the id of author | ` get_content('created_by=2');` | 
+|`content_type`  | the type of the content, currently supported are `page` or `post`  | ` get_content('content_type=post');` | 
+|`title`  | the title of the content  | ` get_content('title=Home');` | 
+|`url`  | the url of the content  | ` get_content('url=about-us');` | 
+|`position`  | position of the content  | ` get_content('position=1');` | 
+|`is_active`  | get the published content | ` get_content('is_active=y');` | 
+|`is_home`  | get the home page | ` get_content('is_home=y');` | 
+|`is_deleted`  | get the deleted content | ` get_content('is_deleted=y');` | 
+|`subtype`  | get content by sub-type, `post` and `product` are available by default | ` get_content('subtype=product');` | 
+   
+ 
+
 ###Function: pages_tree
 You can use this function to print pages and subpages as UL tree.
 
@@ -11,7 +62,7 @@ You can use this function to print pages and subpages as UL tree.
 The function works this way:
 `pages_tree($params)`
 
-the `$params` variable may be a sting or array
+the `$params` variable may be a string or array
 
 
 
@@ -64,6 +115,8 @@ print  $pages_tree;
 
 
 ##Modules
+
+---
 Those functions allows you to work with modules from PHP
 
 
