@@ -49,7 +49,7 @@ Parameters and some of the DB table fields
 |parameter  | description |  usage|
 |--------------|--------------|--------------|
 |`id`  | the id of the page or post | ` get_content('id=1');` |
-|`content_type`  | the type of the content, currently supported are `page` or `post`  | ` get_content('content_type=post');` | 
+|`content_type`  | the type of the content, by default supported are `page` or `post`   | ` get_content('content_type=post');` | 
 |`parent`   | the id of the parent page | ` get_content('content_type=page&parent=0');` //gets all main pages |
 | `category` | id or ids of category  | ` get_content('category=10,11&content_type=post');` | 
 |`created_by`  | the id of author | ` get_content('created_by=2');` | 
@@ -134,7 +134,7 @@ Those functions allows you to work with modules from PHP
 
 
 ###Function: module_templates
-
+--------
 `module_templates($module_name, $template_name = false)`
 
 Returns all templates for given `$module_name`, 
@@ -184,9 +184,8 @@ var_dump($skin_file);
 
 
 #PHP Contstants
-
+--------
 #### Directory constants
-
 |constant  | description |   example value|
 |--------------|--------------|--------------|
 |`DS`  |  the directory separator | `\` - on Windows, `/` on Linux |
