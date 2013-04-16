@@ -104,6 +104,12 @@ mw.require('files.js', true);
 How to make uploader
 `mw.files.uploader` method is used to make a file uploader from Javascript.
 
+Set holder element
+```html
+  <div id="mw_uploader" class="mw-ui-btn">Browse files</div>
+```
+
+Load from Javascript
 ```javascript
 $(document).ready(function(){
 
