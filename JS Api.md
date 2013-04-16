@@ -102,22 +102,22 @@ mw.require('files.js', true);
 ### Method: mw.files.uploader
 
 How to make uploader
-`mw.files.uploader` method is used to make a file uploader.
+`mw.files.uploader` method is used to make a file uploader from Javascript.
 
 ```javascript
- <script type="text/javascript">
-		var uploader = mw.files.uploader({
+$(document).ready(function(){
+		
+        var uploader = mw.files.uploader({
 			filetypes:"zip,jpg,png",
 			multiple:false
 		});
 		
-		$(document).ready(function(){
 		mw.$("#mw_uploader").append(uploader);
 				$(uploader).bind("FileUploaded", function(obj, data){
 					alert(data.src);	
 			});			
-		});
-</script>
+});
+		
 ```
 
 ### Parameters for `mw.files.uploader`
