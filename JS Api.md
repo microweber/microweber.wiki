@@ -9,7 +9,7 @@ mw.require('forms.js', true);
 </script>
 ```
  
-##mw.form.post
+##Function: mw.form.post
 ---
 Allows you to post form fields found in some DOM element by AJAX
 
@@ -40,7 +40,7 @@ mw.require('utils.js', true);
 </script>
 ```
 
-###Function: mw.notification
+##Function: mw.notification
 --------
 Allows you to show notifications to the user's' screen. 
 
