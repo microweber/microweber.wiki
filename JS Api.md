@@ -29,7 +29,7 @@ var resp =  (this);
 
 #utils.js
 ---
-Gives you manu useful functions.
+Gives you many useful functions.
 
 Usage
 
@@ -56,6 +56,7 @@ It comes with several methods.
 ```
 
 
+### Method:  mw.notification.msg
 If you want to post something and handle the server response
 
 use the `mw.notification.msg` function with parameter = the server response
@@ -75,3 +76,54 @@ $.post(mw.settings.api_url+'admin/backup/api/create', data ,
 );
      
 ```
+
+
+
+
+
+
+
+#files.js
+---
+Gives you functions to work with files. Upload. Unzip, etc. 
+
+Usage
+
+Require the files api anywhere in the HTML
+```html
+<script  type="text/javascript">
+mw.require('files.js', true);
+</script>
+```
+
+
+
+
+### Method: mw.files.uploader
+
+How to make uploader
+`mw.files.uploader` method is used to make a file uploader.
+
+```javascript
+ <script type="text/javascript">
+		var uploader = mw.files.uploader({
+			filetypes:"zip,jpg,png",
+			multiple:false
+		});
+		
+		$(document).ready(function(){
+		mw.$("#mw_uploader").append(uploader);
+				$(uploader).bind("FileUploaded", function(obj, data){
+					alert(data.src);	
+			});			
+		});
+</script>
+```
+
+### Parameters for `mw.files.uploader`
+parameter  | description |  usage|
+|--------------|--------------|--------------|
+|`filetypes`  | type of file, you can set custom file types supported by the uploader. Some predefined filetypes are `images`, `videos`, `files`, `documents`, `archives`, `all` | `filetypes:"zip,jpg,png"` |
+|`multiple`  | if set to true will allow the user to upload multiple files| `multiple:true` |
+
+ 
